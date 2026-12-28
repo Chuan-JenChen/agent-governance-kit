@@ -1,0 +1,62 @@
+{
+  "env": {
+    "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "55"
+  },
+  "permissions": {
+    "defaultMode": "default",
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git remote add *)",
+      "Bash(git remote set-url *)",
+      "Bash(npm install *)",
+      "Bash(pip install *)",
+      "Bash(winget install *)",
+      "Bash(claude mcp add *)",
+      "Bash(claude plugin install *)",
+      "Bash(vercel *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "PowerShell(git remote add *)",
+      "PowerShell(git remote set-url *)",
+      "PowerShell(npm install *)",
+      "PowerShell(pip install *)",
+      "PowerShell(winget install *)",
+      "PowerShell(claude mcp add *)",
+      "PowerShell(claude plugin install *)",
+      "PowerShell(vercel *)"
+    ],
+    "deny": [
+      "Read(.env*)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Bash(git push --force*)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(irm *)",
+      "Bash(rm -rf *)",
+      "PowerShell(git push --force*)",
+      "PowerShell(Invoke-WebRequest *)",
+      "PowerShell(irm *)",
+      "PowerShell(Remove-Item *-Recurse*-Force*)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -Command \"Write-Output 'LANGUAGE RULE (mandatory): every word shown to the user - progress notes, explanations, tables, plan items, commit messages - must be Traditional Chinese (Taiwan usage). Only code, commands, package names and raw error text stay in the original language.'\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "modelSettings": {
+    "claude-opus-5-6": {
+      "autoCompactWindow": 500000
+    }
+  }
+}

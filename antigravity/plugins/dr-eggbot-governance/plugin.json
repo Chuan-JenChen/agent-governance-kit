@@ -1,0 +1,11 @@
+{
+  "name": "dr-eggbot-governance",
+  "displayName": "Dr. Eggbot v2 Governance",
+  "version": "1.2.0",
+  "description": "dr eggbot v2 工程、資安與實戰教練治理套件：內建 Zero-Trust 資安防線（R01–R10）、雙軌標準（Poteto Mode / Tightness）、Mentor-Coach 防退化協議、最小權限 Subagent 設計器，以及對話與排程巡檢。",
+  "suggestedPrompts": [
+    "進入 coach-mode 針對我的架構或 SQL/DBT 設計給予專家方向並進行邊界壓測",
+    "使用 design-agent 建立一個內建資安防線與最小權限的新 Subagent",
+    "執行 transcript-healthcheck 掃描近期專案摩擦、紅區 AI 依賴比例與規則膨脹問題"
+  ]
+}

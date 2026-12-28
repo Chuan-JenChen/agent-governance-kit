@@ -1,0 +1,13 @@
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+*oauth*
+*token*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+node_modules/
